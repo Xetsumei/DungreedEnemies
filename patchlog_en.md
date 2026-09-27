@@ -1,5 +1,15 @@
 # DungreedEnemies — Update history
 
+## 1.3.0 — 2026-09-27
+
+- Niflheim, The Ice Witch is now easier.
+- Ice pillars no longer block the first 8 hits. They take damage from the first hit.
+- After all pillars break, the damage window lasts 8 seconds instead of 6, and each window can remove 33% of her max HP instead of 25%. She can now be defeated after as few as three pillar breaks (previously four).
+- Her straight ice spear now shows its path for 0.6 seconds, then flies along that line.
+- Side attacks (ice spears, ice arrows and the teleporting hammer) pause while a main pattern such as a pillar barrage or icicle rain is running, and are used only between patterns.
+- The pillars' aimed barrage fires 16 volleys instead of 24.
+- Ice bullets fired by the pillars no longer inflict frostbite. Ice spears and icicles still do.
+
 ## 1.2.9 — 2026-09-18
 
 - The LizardMan Centurion's roar no longer lands instantly. A circular warning covering its real damage radius appears first, and the roar follows 1.5 seconds later. Attack speed and other mods' pattern speed cannot shorten that warning.
