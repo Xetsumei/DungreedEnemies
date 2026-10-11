@@ -1,5 +1,9 @@
 # DungreedEnemies — Update history
 
+## 1.3.1 — 2026-10-11
+
+- Fixed being chain-stunned by Lilith's drain attack with no way to escape. When two or more Liliths alternated, their stuns kept extending each other. A stun now lasts at most 2.5 seconds in total, and you cannot be grabbed again for 2 seconds after it ends.
+
 ## 1.3.0 — 2026-09-27
 
 - Niflheim, The Ice Witch is now easier.
