@@ -1,5 +1,9 @@
 # DungreedEnemies — Update history
 
+## 1.3.2 — 2026-11-29
+
+- Checked compatibility with Sephiria 1.1.4. No gameplay changes.
+
 ## 1.3.1 — 2026-10-11
 
 - Fixed being chain-stunned by Lilith's drain attack with no way to escape. When two or more Liliths alternated, their stuns kept extending each other. A stun now lasts at most 2.5 seconds in total, and you cannot be grabbed again for 2 seconds after it ends.
