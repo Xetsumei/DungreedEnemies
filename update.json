@@ -1,7 +1,7 @@
 {
-    "version":  "1.3.2",
-    "zip":  "https://github.com/Xetsumei/DungreedEnemies/releases/download/1.3.2/DungreedEnemies.zip",
-    "sha256":  "e911f1a588347e4099480f117b5f2d44e1fd15782392a892b77e89c4617dd064",
+    "version":  "1.3.3",
+    "zip":  "https://github.com/Xetsumei/DungreedEnemies/releases/download/1.3.3/DungreedEnemies.zip",
+    "sha256":  "1a0dfb879a87cfe455bb7e0bcb806303ab385f58b19de10feaf3f1fe7998ec9f",
     "dllEntry":  "DungreedEnemies.dll",
     "libsVersion":  1,
     "notes":  ""

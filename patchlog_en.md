@@ -1,5 +1,12 @@
 # DungreedEnemies — Update history
 
+## 1.3.3 — 2026-12-20
+
+- Fixed the Workshop version missing its asset file (`DungreedEnemies.pak`), which kept Dungreed enemies from appearing and stalled boss rooms.
+- If the assets cannot be read, Dungreed bosses are no longer offered and the original boss appears instead.
+- Checked compatibility with Sephiria 1.1.5.
+- Uses the Harmony that ships with the game instead of the copy bundled with the mod. Requires Sephiria 1.1.0 or later.
+
 ## 1.3.2 — 2026-11-29
 
 - Checked compatibility with Sephiria 1.1.4. No gameplay changes.
