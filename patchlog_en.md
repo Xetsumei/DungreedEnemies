@@ -1,5 +1,9 @@
 # DungreedEnemies — Update history
 
+## 1.3.4 — 2026-12-26
+
+- Fixed boss music stopping mid-fight and never coming back. The music now resumes while the boss is alive after you spectate or revive in multiplayer, walk away from the boss and return, or when many sound effects play at once.
+
 ## 1.3.3 — 2026-12-20
 
 - Fixed the Workshop version missing its asset file (`DungreedEnemies.pak`), which kept Dungreed enemies from appearing and stalled boss rooms.
